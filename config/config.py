@@ -126,8 +126,8 @@ clean = {}
 autoclean = []
 
 # --- Default Images ---
-START_IMG_URL = getenv("START_IMG_URL", "https://i.ibb.co/VrbBW39/file-00000000fc9c8208a9c65e000748c4d3.png")
-PING_IMG_URL = getenv("PING_IMG_URL", "https://i.ibb.co/VrbBW39/file-00000000fc9c8208a9c65e000748c4d3.png")
+START_IMG_URL = getenv("START_IMG_URL", "https://files.catbox.moe/l7jyv4.jpg")
+PING_IMG_URL = getenv("PING_IMG_URL", "https://files.catbox.moe/fozy1t.png")
 PLAYLIST_IMG_URL = getenv("PLAYLIST_IMG_URL", "https://i.ibb.co/VrbBW39/file-00000000fc9c8208a9c65e000748c4d3.png")
 GLOBAL_IMG_URL = getenv("GLOBAL_IMG_URL", "https://i.ibb.co/VrbBW39/file-00000000fc9c8208a9c65e000748c4d3.png")
 STATS_IMG_URL = getenv("STATS_IMG_URL", "https://i.ibb.co/VrbBW39/file-00000000fc9c8208a9c65e000748c4d3.png")
